@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="420" viewBox="0 0 1500 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071321"/>
+      <stop offset=".55" stop-color="#0B1B2E"/>
+      <stop offset="1" stop-color="#10152B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#29435B" stroke-width="1" opacity=".26"/>
+    </pattern>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1500" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1500" height="420" rx="24" fill="url(#grid)"/>
+
+  <!-- Subtle YM watermark -->
+  <g opacity=".055" fill="#B9D5E8" font-family="Arial,sans-serif" font-weight="700">
+    <text x="940" y="360" font-size="300" letter-spacing="-18">YM</text>
+    <text x="80" y="395" font-size="58">YASHIKA MALHOTRA</text>
+  </g>
+
+  <!-- Flowing analytical data waves -->
+  <g fill="none" stroke="url(#accent)" opacity=".42">
+    <path d="M-30 320 C180 180 280 410 490 285 S800 170 1000 270 S1300 360 1540 190" stroke-width="3"/>
+    <path d="M-30 350 C180 210 280 440 490 315 S800 200 1000 300 S1300 390 1540 220" stroke-width="1.5"/>
+    <path d="M900 0V420M1040 0V420M1180 0V420" opacity=".12"/>
+  </g>
+
+  <!-- Digital network points -->
+  <g opacity=".5" fill="#22D3EE">
+    <circle cx="1010" cy="100" r="3"/>
+    <circle cx="1100" cy="70" r="2"/>
+    <circle cx="1200" cy="135" r="3"/>
+    <circle cx="1320" cy="80" r="2"/>
+    <circle cx="1400" cy="160" r="3"/>
+  </g>
+
+  <!-- Main identity -->
+  <g transform="translate(92 90)">
+    <rect x="0" y="0" width="5" height="205" rx="3" fill="url(#accent)"/>
+
+    <text x="42" y="86" fill="#F8FAFC"
+      font-family="Arial,sans-serif" font-size="64"
+      font-weight="700" letter-spacing="5">
+      YASHIKA <tspan fill="#67E8F9">MALHOTRA</tspan>
+    </text>
+
+    <text x="45" y="142" fill="#D6E4F0"
+      font-family="Arial,sans-serif" font-size="25"
+      letter-spacing="3">
+      DATA ANALYTICS · FINANCIAL CRIME ANALYTICS
+    </text>
+
+    <text x="45" y="185" fill="#A5B4C7"
+      font-family="Arial,sans-serif" font-size="22"
+      letter-spacing="1.5">
+      BUSINESS INTELLIGENCE | SQL | PYTHON | POWER BI
+    </text>
+  </g>
+
+  <!-- Analytics bar visualization -->
+  <g transform="translate(1270 74)" opacity=".75" filter="url(#glow)">
+    <path d="M0 180V95H32V180M52 180V55H84V180M104 180V20H136V180"
+      fill="none" stroke="url(#accent)" stroke-width="9"/>
+    <path d="M-8 195H150" stroke="#22D3EE" stroke-width="2" opacity=".7"/>
+  </g>
+
+  <!-- Signature tagline and watermark -->
+  <text x="104" y="365" fill="#67E8F9"
+    font-family="Arial,sans-serif" font-size="19"
+    letter-spacing="4" opacity=".9">
+    TURNING COMPLEX DATA INTO CLEAR INSIGHTS
+  </text>
+
+  <text x="1390" y="385" text-anchor="end"
+    fill="#8CA5BD" font-family="Arial,sans-serif"
+    font-size="14" letter-spacing="2">
+    YM · DATA / RISK / INSIGHTS
+  </text>
+</svg>
