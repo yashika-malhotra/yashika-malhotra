@@ -1,122 +1,319 @@
+
+<!-- ==========================================================
+     YASHIKA MALHOTRA | GITHUB PROFILE
+     Data Analytics | Financial Crime | Business Intelligence
+=========================================================== -->
+
 <div align="center">
-<h1> Hi there, I'm <b>Yashika Malhotra</b> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand%20Medium-Light%20Skin%20Tone.png" alt="Waving Hand Medium-Light Skin Tone" width="50" height="50" />
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Slightly%20Smiling%20Face.png" alt="Slightly Smiling Face" width="40" height="40" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Yashika+Malhotra;Data+Analytics+%7C+Financial+Crime+Analytics;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Turning+Complex+Data+Into+Clear+Insights." />
+
+
+<br/>
+
+# YASHIKA MALHOTRA
+
+### Data Analytics · Financial Crime Analytics · Business Intelligence
+
+**Forensic Data Analyst @ PwC | 4+ Years of Experience**
+
+<br/>
+
+<a href="https://www.linkedin.com/in/yashika-malhotra-profile/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin"/>
+</a>
+<a href="mailto:yashikamalhotra3101@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail"/>
+</a>
+<a href="https://github.com/yashika-malhotra">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github"/>
+</a>
+
+</div>
+
+---
+
+## 01 / ABOUT ME
+
+I'm a **Data Analyst with 4+ years of experience** across financial services, forensic analytics and business intelligence.
+
+Currently working at **PwC**, contributing to forensic and AML/KYC transformation engagements, including KYC analytics for a major Canadian bank.
+
+I enjoy working with complex datasets, identifying patterns, improving data quality and translating analytical findings into meaningful business insights.
+
+**My areas of expertise**
+
+- Financial Crime Analytics — AML, KYC and Fraud Analytics
+- Data Analytics — SQL, Python, EDA and Statistical Analysis
+- Data Quality — Validation, Reconciliation and Source-to-Target Mapping
+- Entity Intelligence — Fuzzy Matching and Customer Entity Resolution
+- Business Intelligence — Power BI, Tableau and KPI Reporting
+- Business Collaboration — Stakeholder Management and JIRA
+
+<br/>
+
+<div align="center">
+
+| 99% | 35% | 20% |
+|:---:|:---:|:---:|
+| Data Accuracy | Processing Efficiency Improvement | Manual Rework Reduction |
+| PwC | PwC | PwC |
+
+</div>
+
+---
+
+## 02 / TECHNICAL EXPERTISE
+
+<div align="center">
+
+**LANGUAGES & DATABASES**
+
+<img src="https://skillicons.dev/icons?i=python,mysql"/>
+
 <br/><br/>
-</h1> 
 
-# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Animals%20and%20Nature/Fire.webp" alt="Fire" width="30" height="30" /> 👩‍💻 About Me  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Animals%20and%20Nature/Fire.webp" alt="Fire" width="30" height="30" /> 
+**ANALYTICS & VISUALIZATION**
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+
+<br/><br/>
+
+**DATA & ANALYTICAL TECHNIQUES**
+
+<img src="https://img.shields.io/badge/Advanced%20SQL-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/EDA-64748B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Statistical%20Analysis-64748B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hypothesis%20Testing-64748B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Fuzzy%20Matching-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Entity%20Resolution-0891B2?style=flat-square"/>
+
+<br/><br/>
+
+**PLATFORMS & TOOLS**
+
+<img src="https://img.shields.io/badge/Azure%20Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white"/>
+
+</div>
+
+---
+
+## 03 / FEATURED PROJECTS
+
+### 01. AML Data Mart & Analytics
+
+<a href="https://github.com/yashika-malhotra/AML-Data-Mart-Analytics">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+Building a structured AML analytics solution to identify suspicious transaction patterns and data quality exceptions.
+
+- Designed a normalized data model covering customers, accounts, transactions and alerts.
+- Processed 153K transactions through SQL ETL workflows.
+- Identified 6,201 records failing data quality checks.
+- Developed red-flag rules for structuring, fan-out and high-risk wires.
+- Achieved 92% precision and validated insights through statistical analysis.
+- Delivered an Excel report and Power BI dashboard.
+
+`SQL` `Python` `Pandas` `Seaborn` `Power BI`
+
+<div align="center">
+
+**153K Transactions** · **6,201 DQ Exceptions** · **92% Precision**
+
+</div>
+
+---
+
+### 02. AML Transaction Monitoring
+
+<a href="https://github.com/yashika-malhotra/AML-Transaction-Monitoring">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+Analyzing transaction patterns to identify potential money laundering typologies.
+
+- Analyzed 9.5M transactions using SQL CTEs and window functions.
+- Profiled suspicious activity across payment types and typologies.
+- Identified cash deposits as having the highest laundering rate (0.62%).
+- Validated the relationship through chi-square testing (p < 0.001).
+- Created a two-page Tableau dashboard covering AML KPIs and red flags.
+
+`SQL` `Python` `Tableau` `Hypothesis Testing`
+
+<div align="center">
+
+**9.5M Transactions** · **0.62% Highest Identified Rate** · **p < 0.001**
+
+</div>
+
+---
+
+### 03. Customer Entity Resolution & Relationship Graph
+
+<a href="https://github.com/yashika-malhotra/Customer-Entity-Resolution">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+Resolving fragmented customer identities and identifying relationships across inconsistent records.
+
+- Processed 2,400 inconsistent customer records.
+- Consolidated records into 2,002 unique customer entities.
+- Applied fuzzy matching and TF-IDF similarity.
+- Used graph connected components to create customer clusters.
+- Achieved 100% precision, recall and cluster purity on the evaluated dataset.
+
+`Python` `Pandas` `RapidFuzz` `scikit-learn` `NetworkX`
+
+<div align="center">
+
+**2,400 Records** · **2,002 Unique Entities** · **100% Evaluated Precision & Recall**
+
+</div>
+
+---
+
+## 04 / PROFESSIONAL JOURNEY
+
+**PwC | Forensic Data Analyst**
+
+`November 2024 – Present`
+
+- Leading analytics activities across forensic and AML/KYC transformation engagements.
+- Supporting KYC analytics for a major Canadian banking client.
+- Developing SQL- and Python-based data processing and validation workflows.
+- Working on data reconciliation, quality checks and source-to-target mappings.
+- Applying fuzzy matching and entity resolution techniques.
+- Supporting data modeling, documentation and stakeholder coordination.
+
+<sub>Recognition: Bright Beginner of the Quarter · Champions League Award</sub>
+
 <br/>
-<p align='left'>- I am <b>Yashika Malhotra</b>, currently embarking on my <b>Data Scientist journey</b> from Scaler</p>
-<p align='left'>- 💻 I am a <b>Data Analyst</b> as well as 📱<b>ML / AI enthusiast</b></p>
-<p align='left'>- I love ❤ to make <b>exciting and real-world data projects</b></p>
-<p align='left'>- I enjoy learning 🚀 new languages for new <b>technologies and tools</b> used in <b>Web Development</b> and <b>Data Science</b></p>
-<p align='left'>- 🧠 I work with libraries such as <b>Numpy, Pandas, Matplotlib, Seaborn</b> and <b>Scikit-learn</b> for building ML models (like <b>classification, regression, and clustering</b>)</p>
-<p align='left'>- 🔭 I have completed <b>live projects</b> for <b>Netflix, Ola, Aerofit, Walmart, LoanTap, Yulu</b>, and more</p>
-<p align='left'>- 🌐 I am also a <b>Web Developer</b> and <b>Logo Designer</b> who enjoys creating <b>dynamic and interactive websites</b></p>
-<p align='left'>- 💬 For <b>project collaboration</b> or any <b>informative discussion</b>, connect on <b>LinkedIn</b> 😎😇</p>
+
+**Aon | Senior Benefits Processor / Analyst**
+
+`April 2022 – November 2024`
+
+- Analyzed large-scale APAC pension and benefits datasets using advanced SQL.
+- Developed Excel, Power BI and Tableau reports for operational performance and client KPIs.
+- Conducted root cause analysis of recurring data discrepancies.
+- Maintained 100% SLA compliance and consistently ranked among the top 5% of analysts.
+
+<sub>Recognition: Two Silver Awards</sub>
+
+---
+
+## 05 / EDUCATION & LEARNING
+
+**Scaler Academy**
+
+Specialization in Data Science & Machine Learning
+
+`July 2023 – May 2025`
+
+SQL · Python · EDA · Supervised & Unsupervised Learning · Computer Vision · NLP
+
+**Amity University**
+
+B.Sc. (Hons.) Forensic Science
+
+`2018 – 2021`
+
+---
+
+## `06` / MY ANALYTICAL APPROACH
+
+I believe effective analytics starts with understanding the business problem, not just querying data.
+
+```mermaid
+flowchart TD
+    A["01 | Business Problem"] --> B["02 | Data Collection"]
+    B --> C["03 | Data Validation & Cleaning"]
+    C --> D["04 | Exploratory Data Analysis"]
+    D --> E["05 | Pattern Identification"]
+    E --> F["06 | Statistical Analysis"]
+    F --> G["07 | Business Insights"]
+    G --> H["08 | Reporting & Visualization"]
+
+    style A fill:#164e63,color:#ffffff,stroke:#22d3ee
+    style H fill:#164e63,color:#ffffff,stroke:#22d3ee
+```
+
+<div align="center">
+
+*From raw data to actionable business insights.*
+
+</div>
+
+
+
+---
+
+## 07 / GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yashika-malhotra&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=yashika-malhotra&theme=transparent&hide_border=true"/>
+
+<br/><br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashika-malhotra&layout=compact&theme=transparent&hide_border=true&langs_count=6"/>
+
+</div>
+
+---
+
+## 08 / CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/yashika-malhotra/yashika-malhotra/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/yashika-malhotra/yashika-malhotra/output/snake.svg">
+  <img alt="Contribution snake"
+    src="https://raw.githubusercontent.com/yashika-malhotra/yashika-malhotra/output/snake.svg"
+    width="100%">
+</picture>
 
 
 </div>
-<br/>
-<hr/>
 
-# Languages and Tools <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Hammer and Wrench" width="25" height="25" />
-<div>
+---
 
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-<img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"/> 
-<img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1"/>
-<img src="https://www.vectorlogo.zone/logos/google_bigquery/google_bigquery-ar21.svg" width="80" height="35"/>
-<img src="https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+## 09 / LET'S CONNECT
 
-<img src="https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252"/>
-<img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black"/>
-<img src="https://img.shields.io/badge/seaborn-%231572B6.svg?style=for-the-badge&logo=seaborn&logoColor=white"/>
-<img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white"/>
-<img src="https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue"/>
-<img src="https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white"/>
-<img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white"/>
-<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-<img src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white"/>
-<img src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/>
+I'm always interested in meaningful conversations around Data Analytics, Financial Crime Analytics, Business Intelligence and data-driven problem solving.
 
-<img src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Atom-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=white"/>
-<img src="https://img.shields.io/badge/CodePen-white?style=for-the-badge&logo=codepen&logoColor=black"/>
-<img src="https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/sublime_text-%23575757.svg?style=for-the-badge&logo=sublime-text&logoColor=important"/>
-<img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2b%2b&logoColor=black"/>
-<img src="https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Access-A4373A?style=for-the-badge&logo=microsoft-access&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_SharePoint-0078D4?style=for-the-badge&logo=microsoft-sharepoint&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" />
-<img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white"/>
-<img src="https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" />
+<div align="center">
 
-<img src="https://img.shields.io/badge/Microsoft_Visio-3955A3?style=for-the-badge&logo=microsoft-visio&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dropbox-%233B4D98.svg?style=for-the-badge&logo=Dropbox&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white"/>
-<img src="https://img.shields.io/badge/Smartsheet-003366?style=for-the-badge&logo=smartsheet&logoColor=white"/>
-<img src="https://img.shields.io/badge/OneDrive-white?style=for-the-badge&logo=Microsoft%20OneDrive&logoColor=0078D4"/>
-<img src="https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white"/>
-<img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-<img src="https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white" />
+<a href="https://www.linkedin.com/in/yashika-malhotra-profile/">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:yashikamalhotra3101@gmail.com">
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=yashika-malhotra&style=flat-square&color=0891B2&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+**ANALYZE · SOLVE · IMPROVE**
+
+<sub>Turning complex data into clear insights.</sub>
 
 </div>
-<hr/>
-
-# Connect with me <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Backhand%20Index%20Pointing%20Down%20Medium-Light%20Skin%20Tone.png" alt="Backhand Index Pointing Down Medium-Light Skin Tone" width="25" height="25" />
-<div id="badges" align="center">
-  <a href="mailto:yashikamalhotra3101@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://www.linkedin.com/in/yashika-malhotra-profile/" target="_blank">
-    <img  src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://leetcode.com/yashikamalhotra3101/">
-    <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06"  alt="Youtube Badge"/>
-  </a>
-    <a href="https://github.com/yashika-malhotra">
-    <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.hackerrank.com/profile/yashikamalhotra">
-    <img src="https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white"  alt="Youtube Badge"/>
-  </a>
-  <a href="https://www.scaler.com/academy/profile/33d1588dc7ff/">
-    <img src="https://img.shields.io/badge/Scaler-darkblue?style=for-the-badge" alt="Twitter Badge"/>
-  </a>
-  <br/>  <br/> <br/>
-</div>
-
-<hr/>
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yashika-malhotra&theme=default)
-
-<hr/>
-<p>Leave a <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Animals%20and%20Nature/Star.webp" alt="Star" width="25" height="20" /> from <a href ="https://github.com/yashika-malhotra/yashika-malhotra" />here</a> if you like 😁</p>
-
- <br/> <br/> <br/> <br/> <br/>
